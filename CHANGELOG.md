@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.33
+
+### Other changes
+
+### Updated kerning
+
+| Weight | Retuned |
+|---|---|
+| Regular | `o→e` |
+
 ## v0.32
 
 ### No-op hints by default
