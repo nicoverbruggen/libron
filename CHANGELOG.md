@@ -10,6 +10,8 @@ Added space between `f` and `ä ö ü` in all four styles, and moved the dots on
 
 Made the en dash as wide as the figures in all four styles. Its bar is now half an em long, so it is easier to tell apart from the hyphen.
 
+Added the arrows `← → ↑ ↓ ↩` in all four styles.
+
 ### Adjusted outlines
 
 | Weight | Glyphs |

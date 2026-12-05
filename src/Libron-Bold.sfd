@@ -359,7 +359,7 @@ Grid
   Named: "ceil"
 EndSplineSet
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-3" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-4" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-5" "'mkmk' Mark to Mark in Latin lookup 2 subtable" "Anchor-6" "'mkmk' Mark to Mark in Latin lookup 3 subtable"
-BeginChars: 65980 1229
+BeginChars: 65980 1234
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -31317,6 +31317,121 @@ EndSplineSet
 Kerns2: 1207 90 "Old-style figure kerning subtable" 1209 -8 "Old-style figure kerning subtable" 1210 -18 "Old-style figure kerning subtable" 1211 -33 "Old-style figure kerning subtable" 1213 71 "Old-style figure kerning subtable" 9 -8 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 13 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -7 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 112 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 318 -5 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 352 88 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 360 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 522 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0"
 Substitution2: "'smcp' Lowercase to Small Capitals in Latin subtable" J.sc
 Comment: "Contextual dotless j. Keeps the stem, descender and advance of j when an above-mark follows."
+EndChar
+
+StartChar: arrowleft
+Encoding: 8592 8592 1229
+Width: 1600
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+467.5 439.5 m 1,-1,-1
+ 736 171.5 l 1,-1,-1
+ 600 35.5 l 1,-1,-1
+ 100 535.5 l 1,-1,-1
+ 600 1035.5 l 1,-1,-1
+ 736 899.5 l 1,-1,-1
+ 467.5 631.5 l 1,-1,-1
+ 1500 631.5 l 1,-1,-1
+ 1500 439.5 l 1,-1,-1
+ 467.5 439.5 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowup
+Encoding: 8593 8593 1230
+Width: 1200
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+504 1028.5 m 1,-1,-1
+ 236 760 l 1,-1,-1
+ 100 896 l 1,-1,-1
+ 600 1396 l 1,-1,-1
+ 1100 896 l 1,-1,-1
+ 964 760 l 1,-1,-1
+ 696 1028.5 l 1,-1,-1
+ 696 0 l 1,-1,-1
+ 504 0 l 1,-1,-1
+ 504 1028.5 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowright
+Encoding: 8594 8594 1231
+Width: 1600
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+100 439.5 m 1,-1,-1
+ 100 631.5 l 1,-1,-1
+ 1132.5 631.5 l 1,-1,-1
+ 864 899.5 l 1,-1,-1
+ 1000 1035.5 l 1,-1,-1
+ 1500 535.5 l 1,-1,-1
+ 1000 35.5 l 1,-1,-1
+ 864 171.5 l 1,-1,-1
+ 1132.5 439.5 l 1,-1,-1
+ 100 439.5 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowdown
+Encoding: 8595 8595 1232
+Width: 1200
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+504 1396 m 1,-1,-1
+ 696 1396 l 1,-1,-1
+ 696 367.5 l 1,-1,-1
+ 964 636 l 1,-1,-1
+ 1100 500 l 1,-1,-1
+ 600 0 l 1,-1,-1
+ 100 500 l 1,-1,-1
+ 236 636 l 1,-1,-1
+ 504 367.5 l 1,-1,-1
+ 504 1396 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: uni21A9
+Encoding: 8617 8617 1233
+Width: 1800
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+100 535.5 m 1,-1,-1
+ 480 915.5 l 1,-1,-1
+ 616 779.5 l 1,-1,-1
+ 467.5 631.5 l 1,-1,-1
+ 1222 631.5 l 1,-1,-1
+ 1340.5 631.5 1340.5 631.5 1424 715.5 c 0,-1,-1
+ 1508 799 1508 799 1508 918 c 0,-1,-1
+ 1508 1036.5 1508 1036.5 1424 1120 c 0,-1,-1
+ 1340.5 1204 1340.5 1204 1222 1204 c 0,-1,-1
+ 702 1204 l 1,-1,-1
+ 702 1396 l 1,-1,-1
+ 1222 1396 l 1,-1,-1
+ 1420 1396 1420 1396 1560 1256 c 0,-1,-1
+ 1700 1116 1700 1116 1700 918 c 0,-1,-1
+ 1700 719.5 1700 719.5 1560 579.5 c 0,-1,-1
+ 1420 439.5 1420 439.5 1222 439.5 c 0,-1,-1
+ 467.5 439.5 l 1,-1,-1
+ 616 291.5 l 1,-1,-1
+ 480 155.5 l 1,-1,-1
+ 100 535.5 l 1,-1,-1
+EndSplineSet
 EndChar
 
 EndChars

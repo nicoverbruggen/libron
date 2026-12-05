@@ -380,7 +380,7 @@ Grid
 EndSplineSet
 TeXData: 1 0 0 250609 125304 83536 556794 1048576 83536 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-1" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-2" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-3" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-4" "'mark' Mark Positioning in Latin lookup 1 subtable" "Anchor-5" "'mkmk' Mark to Mark in Latin lookup 2 subtable" "Anchor-6" "'mkmk' Mark to Mark in Latin lookup 3 subtable"
-BeginChars: 65981 1230
+BeginChars: 65981 1235
 
 StartChar: .notdef
 Encoding: 65536 -1 0
@@ -31266,6 +31266,121 @@ EndSplineSet
 Kerns2: 1209 15 "Old-style figure kerning subtable" 1208 75 "Old-style figure kerning subtable" 1210 22 "Old-style figure kerning subtable" 1216 12 "Old-style figure kerning subtable" 1211 -24 "Old-style figure kerning subtable" 1207 16 "Old-style figure kerning subtable" 1212 -29 "Old-style figure kerning subtable" 1214 75 "Old-style figure kerning subtable" 9 -5 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 13 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -1 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 112 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 318 -1 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 352 79 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 360 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 522 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0"
 Substitution2: "'smcp' Lowercase to Small Capitals in Latin subtable" J.sc
 Comment: "Contextual dotless j. Keeps the stem, descender and advance of j when an above-mark follows."
+EndChar
+
+StartChar: arrowleft
+Encoding: 8592 8592 1230
+Width: 1600
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+387 456.5 m 1,-1,-1
+ 706 137.5 l 1,-1,-1
+ 600 31.5 l 1,-1,-1
+ 100 531.5 l 1,-1,-1
+ 600 1031.5 l 1,-1,-1
+ 706 925.5 l 1,-1,-1
+ 387 606.5 l 1,-1,-1
+ 1500 606.5 l 1,-1,-1
+ 1500 456.5 l 1,-1,-1
+ 387 456.5 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowup
+Encoding: 8593 8593 1231
+Width: 1200
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+525 1109 m 1,-1,-1
+ 206 790 l 1,-1,-1
+ 100 896 l 1,-1,-1
+ 600 1396 l 1,-1,-1
+ 1100 896 l 1,-1,-1
+ 994 790 l 1,-1,-1
+ 675 1109 l 1,-1,-1
+ 675 0 l 1,-1,-1
+ 525 0 l 1,-1,-1
+ 525 1109 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowright
+Encoding: 8594 8594 1232
+Width: 1600
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+100 456.5 m 1,-1,-1
+ 100 606.5 l 1,-1,-1
+ 1213 606.5 l 1,-1,-1
+ 894 925.5 l 1,-1,-1
+ 1000 1031.5 l 1,-1,-1
+ 1500 531.5 l 1,-1,-1
+ 1000 31.5 l 1,-1,-1
+ 894 137.5 l 1,-1,-1
+ 1213 456.5 l 1,-1,-1
+ 100 456.5 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: arrowdown
+Encoding: 8595 8595 1233
+Width: 1200
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+525 1396 m 1,-1,-1
+ 675 1396 l 1,-1,-1
+ 675 287 l 1,-1,-1
+ 994 606 l 1,-1,-1
+ 1100 500 l 1,-1,-1
+ 600 0 l 1,-1,-1
+ 100 500 l 1,-1,-1
+ 206 606 l 1,-1,-1
+ 525 287 l 1,-1,-1
+ 525 1396 l 1,-1,-1
+EndSplineSet
+EndChar
+
+StartChar: uni21A9
+Encoding: 8617 8617 1234
+Width: 1800
+GlyphClass: 1
+Flags: W
+LayerCount: 2
+Fore
+SplineSet
+100 531.5 m 1,-1,-1
+ 480 911.5 l 1,-1,-1
+ 586 805.5 l 1,-1,-1
+ 387 606.5 l 1,-1,-1
+ 1230 606.5 l 1,-1,-1
+ 1362.5 606.5 1362.5 606.5 1456.5 700 c 0,-1,-1
+ 1550 794 1550 794 1550 926 c 0,-1,-1
+ 1550 1058.5 1550 1058.5 1456.5 1152.5 c 0,-1,-1
+ 1362.5 1246 1362.5 1246 1230 1246 c 0,-1,-1
+ 710 1246 l 1,-1,-1
+ 710 1396 l 1,-1,-1
+ 1230 1396 l 1,-1,-1
+ 1425 1396 1425 1396 1562.5 1258.5 c 0,-1,-1
+ 1700 1121 1700 1121 1700 926 c 0,-1,-1
+ 1700 731.5 1700 731.5 1562.5 594 c 0,-1,-1
+ 1425 456.5 1425 456.5 1230 456.5 c 0,-1,-1
+ 387 456.5 l 1,-1,-1
+ 586 257.5 l 1,-1,-1
+ 480 151.5 l 1,-1,-1
+ 100 531.5 l 1,-1,-1
+EndSplineSet
 EndChar
 
 EndChars
