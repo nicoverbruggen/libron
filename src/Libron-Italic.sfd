@@ -13858,17 +13858,17 @@ EndChar
 
 StartChar: endash
 Encoding: 8211 8211 514
-Width: 1088
+Width: 1210
 GlyphClass: 1
 Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-136 560 m 1,0,-1
- 992 560 l 1,1,-1
- 957 442 l 1,2,-1
- 101 442 l 1,3,-1
- 136 560 l 1,0,-1
+117 560 m 1,0,-1
+ 1134 560 l 1,1,-1
+ 1099 442 l 1,2,-1
+ 82 442 l 1,3,-1
+ 117 560 l 1,0,-1
 EndSplineSet
 Kerns2: 647 -86 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 645 -91 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 643 -26 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 641 -56 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 640 -80 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 639 -99 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 615 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 613 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 611 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 380 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 318 -1 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 294 -62 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 293 -171 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 96 -97 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 91 -56 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 89 -36 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 64 -112 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 62 -31 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 59 -112 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 57 -146 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 48 -62 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 13 -224 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 12 -127 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 1" 1205 -70 "Small-cap figure kerning subtable" 1203 -74 "Small-cap figure kerning subtable" 1201 -21 "Small-cap figure kerning subtable" 1199 -46 "Small-cap figure kerning subtable" 1198 -65 "Small-cap figure kerning subtable" 1197 -81 "Small-cap figure kerning subtable" 1206 47 "Old-style figure kerning subtable" 1210 -99 "Old-style figure kerning subtable" 1207 -97 "Old-style figure kerning subtable" 1208 -150 "Old-style figure kerning subtable" 1209 75 "Old-style figure kerning subtable" 1211 75 "Old-style figure kerning subtable" 1213 -150 "Old-style figure kerning subtable" 1215 75 "Old-style figure kerning subtable"
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 9 subtable" endash.case
@@ -16444,7 +16444,7 @@ EndChar
 
 StartChar: endash.case
 Encoding: 65580 -1 608
-Width: 1118
+Width: 1240
 GlyphClass: 1
 Flags: MW
 LayerCount: 2

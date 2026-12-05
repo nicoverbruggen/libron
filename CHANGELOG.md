@@ -8,14 +8,16 @@ Reworked the lowercase `y` in Regular and Bold. The stroke no longer bends at th
 
 Added space between `f` and `ä ö ü` in all four styles, and moved the dots on `ä ö ü` slightly to the right, so the dots no longer crowd the top of the `f`.
 
+Made the en dash as wide as the figures in all four styles. Its bar is now half an em long, so it is easier to tell apart from the hyphen.
+
 ### Adjusted outlines
 
 | Weight | Glyphs |
 |---|---|
-| Regular | `y ä ö ü` |
-| Bold | `y ä ö ü` |
-| Italic | `ä ö ü` |
-| Bold Italic | `ä ö ü` |
+| Regular | `y ä ö ü –` |
+| Bold | `y ä ö ü –` |
+| Italic | `ä ö ü –` |
+| Bold Italic | `ä ö ü –` |
 
 ### Updated kerning
 
