@@ -21,7 +21,6 @@ Added space between `f` and `ä ö ü` in all four styles, and moved the dots on
 
 | Weight | Retuned |
 |---|---|
-| Regular | `o→e` |
 | All four styles | `f→ä f→ö f→ü ff→ä ff→ö ff→ü` |
 
 ## v0.32
