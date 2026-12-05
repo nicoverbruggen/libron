@@ -771,11 +771,11 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-134 587 m 1,0,-1
- 619 587 l 1,1,-1
- 619 415 l 1,2,-1
- 134 415 l 1,3,-1
- 134 587 l 1,0,-1
+134 618 m 1,0,-1
+ 619 618 l 1,1,-1
+ 619 446 l 1,2,-1
+ 134 446 l 1,3,-1
+ 134 618 l 1,0,-1
 EndSplineSet
 Kerns2: 847 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 864 -114 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 866 -96 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 859 -134 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 647 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -77 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -47 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -58 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -102 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 380 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -167 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 96 -94 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 91 -105 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 89 -78 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 83 -40 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 64 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 62 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -119 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -142 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -61 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 13 -153 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 12 -122 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1206 -39 "Small-cap figure kerning subtable" 1204 -62 "Small-cap figure kerning subtable" 1202 -7 "Small-cap figure kerning subtable" 1200 -38 "Small-cap figure kerning subtable" 1199 -47 "Small-cap figure kerning subtable" 1198 -82 "Small-cap figure kerning subtable" 1207 28 "Old-style figure kerning subtable" 1211 -107 "Old-style figure kerning subtable" 1208 -102 "Old-style figure kerning subtable" 1209 -111 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 75 "Old-style figure kerning subtable" 1214 -130 "Old-style figure kerning subtable" 1216 75 "Old-style figure kerning subtable"
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 9 subtable" hyphen.case
@@ -2594,7 +2594,13 @@ GlyphClass: 1
 Flags: MW
 LayerCount: 2
 Fore
-Refer: 514 8211 N 1 0 0 1 -124 -730 2
+SplineSet
+0 -163 m 1,0,-1
+ 891 -163 l 1,1,-1
+ 891 -296 l 1,2,-1
+ 0 -296 l 1,3,-1
+ 0 -163 l 1,0,-1
+EndSplineSet
 Kerns2: 525 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 521 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 518 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 379 35 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 334 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 245 35 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 229 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 227 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 225 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 223 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 192 6 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 98 -56 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 83 3 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 77 35 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 74 69 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 30 18 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 17 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 15 59 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 3 -56 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1229 35 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0"
 EndChar
 
@@ -13385,11 +13391,11 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-105 567 m 1,0,-1
- 1105 567 l 1,1,-1
- 1105 434 l 1,2,-1
- 105 434 l 1,3,-1
- 105 567 l 1,0,-1
+105 598 m 1,0,-1
+ 1105 598 l 1,1,-1
+ 1105 465 l 1,2,-1
+ 105 465 l 1,3,-1
+ 105 598 l 1,0,-1
 EndSplineSet
 Kerns2: 847 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 864 -114 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 866 -96 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 859 -135 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 647 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -77 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -47 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -58 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -102 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 380 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 294 -39 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -168 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 96 -94 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 91 -105 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 89 -78 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 83 -40 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 64 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 62 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -119 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -142 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -61 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 13 -153 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 12 -122 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1206 -39 "Small-cap figure kerning subtable" 1204 -62 "Small-cap figure kerning subtable" 1202 -7 "Small-cap figure kerning subtable" 1200 -38 "Small-cap figure kerning subtable" 1199 -47 "Small-cap figure kerning subtable" 1198 -82 "Small-cap figure kerning subtable" 1207 28 "Old-style figure kerning subtable" 1211 -120 "Old-style figure kerning subtable" 1208 -102 "Old-style figure kerning subtable" 1209 -113 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 75 "Old-style figure kerning subtable" 1214 -130 "Old-style figure kerning subtable" 1216 75 "Old-style figure kerning subtable"
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 9 subtable" endash.case
@@ -13403,11 +13409,11 @@ Flags: MW
 LayerCount: 2
 Fore
 SplineSet
-124 567 m 1,0,-1
- 1735 567 l 1,1,-1
- 1735 434 l 1,2,-1
- 124 434 l 1,3,-1
- 124 567 l 1,0,-1
+124 598 m 1,0,-1
+ 1735 598 l 1,1,-1
+ 1735 465 l 1,2,-1
+ 124 465 l 1,3,-1
+ 124 598 l 1,0,-1
 EndSplineSet
 Kerns2: 847 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 864 -114 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 866 -96 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 859 -135 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 647 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -77 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -47 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -58 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -102 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 380 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 294 -39 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -168 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 96 -94 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 91 -105 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 89 -78 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 83 -40 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 64 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 62 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -119 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -142 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -61 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 13 -153 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 12 -122 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1206 -39 "Small-cap figure kerning subtable" 1204 -62 "Small-cap figure kerning subtable" 1202 -7 "Small-cap figure kerning subtable" 1200 -38 "Small-cap figure kerning subtable" 1199 -47 "Small-cap figure kerning subtable" 1198 -82 "Small-cap figure kerning subtable" 1207 28 "Old-style figure kerning subtable" 1211 -120 "Old-style figure kerning subtable" 1208 -102 "Old-style figure kerning subtable" 1209 -113 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 75 "Old-style figure kerning subtable" 1214 -130 "Old-style figure kerning subtable" 1216 75 "Old-style figure kerning subtable"
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 9 subtable" emdash.case
@@ -15788,7 +15794,7 @@ GlyphClass: 1
 Flags: MW
 LayerCount: 2
 Fore
-Refer: 16 45 N 1 0 0 1 10 208 2
+Refer: 16 45 N 1 0 0 1 10 177 2
 Kerns2: 646 -34 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -33 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -7 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -82 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 -100 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 612 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 -128 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 518 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 318 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -113 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 257 -5 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -150 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -112 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -67 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 15 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1205 -27 "Small-cap figure kerning subtable" 1204 -7 "Small-cap figure kerning subtable" 1202 -26 "Small-cap figure kerning subtable" 1200 -39 "Small-cap figure kerning subtable" 1199 -6 "Small-cap figure kerning subtable" 1198 -66 "Small-cap figure kerning subtable" 1208 -32 "Old-style figure kerning subtable" 1209 75 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 -78 "Old-style figure kerning subtable" 1214 75 "Old-style figure kerning subtable" 1215 -34 "Old-style figure kerning subtable"
 EndChar
 
@@ -15865,7 +15871,7 @@ GlyphClass: 1
 Flags: MW
 LayerCount: 2
 Fore
-Refer: 514 8211 N 1 0 0 1 15 208 2
+Refer: 514 8211 N 1 0 0 1 15 177 2
 Kerns2: 646 -34 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -33 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -7 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -82 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 -100 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 612 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 -128 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 518 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 318 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -113 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 257 -5 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -150 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -112 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -67 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 15 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1205 -27 "Small-cap figure kerning subtable" 1204 -7 "Small-cap figure kerning subtable" 1202 -26 "Small-cap figure kerning subtable" 1200 -39 "Small-cap figure kerning subtable" 1199 -6 "Small-cap figure kerning subtable" 1198 -66 "Small-cap figure kerning subtable" 1208 -82 "Old-style figure kerning subtable" 1209 75 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 -84 "Old-style figure kerning subtable" 1214 75 "Old-style figure kerning subtable" 1215 -34 "Old-style figure kerning subtable"
 EndChar
 
@@ -15876,7 +15882,7 @@ GlyphClass: 1
 Flags: MW
 LayerCount: 2
 Fore
-Refer: 515 8212 N 1 0 0 1 15 208 2
+Refer: 515 8212 N 1 0 0 1 15 177 2
 Kerns2: 646 -34 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 645 -9 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 643 -33 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 641 -49 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 640 -7 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 639 -82 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 615 -100 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 613 -110 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 612 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 611 -128 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 518 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 318 0 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 293 -113 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 257 -5 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 59 -150 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 57 -112 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 48 -67 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 15 -189 "'kern' Horizontal Kerning in Latin lookup 0 per glyph data 0" 1205 -27 "Small-cap figure kerning subtable" 1204 -7 "Small-cap figure kerning subtable" 1202 -26 "Small-cap figure kerning subtable" 1200 -39 "Small-cap figure kerning subtable" 1199 -6 "Small-cap figure kerning subtable" 1198 -66 "Small-cap figure kerning subtable" 1208 -82 "Old-style figure kerning subtable" 1209 75 "Old-style figure kerning subtable" 1210 75 "Old-style figure kerning subtable" 1212 -84 "Old-style figure kerning subtable" 1214 75 "Old-style figure kerning subtable" 1215 -34 "Old-style figure kerning subtable"
 EndChar
 

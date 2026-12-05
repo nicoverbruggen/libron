@@ -12,14 +12,16 @@ Made the en dash as wide as the figures in all four styles. Its bar is now half 
 
 Added the arrows `← → ↑ ↓ ↩` in all four styles.
 
+Moved the hyphen, en dash and em dash up to the middle of the lowercase `x` in all four styles, the same height as the arrows.
+
 ### Adjusted outlines
 
 | Weight | Glyphs |
 |---|---|
-| Regular | `y ä ö ü –` |
-| Bold | `y ä ö ü –` |
-| Italic | `ä ö ü –` |
-| Bold Italic | `ä ö ü –` |
+| Regular | `y ä ö ü - – —` |
+| Bold | `y ä ö ü - – —` |
+| Italic | `ä ö ü - – —` |
+| Bold Italic | `ä ö ü - – —` |
 
 ### Updated kerning
 
