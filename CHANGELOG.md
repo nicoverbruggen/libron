@@ -2,19 +2,21 @@
 
 ## v0.33
 
-### Other changes
+### Dashes
 
-Reworked the lowercase `y` in Regular and Bold. The stroke no longer bends at the baseline and the arms meet lower, so the `y` looks less like a `v` with a tail.
+The en dash (–) is longer, so it is easier to tell apart from the hyphen (-). The hyphen, the en dash and the em dash (—) also sit a little higher, in the middle of the lowercase letters.
 
-Added space between `f` and `ä ö ü` in all four styles, and moved the dots on `ä ö ü` slightly to the right, so the dots no longer crowd the top of the `f`.
+### Arrows
 
-Made the en dash as wide as the figures in all four styles. Its bar is now half an em long, so it is easier to tell apart from the hyphen.
+Libron now has arrows: `← → ↑ ↓`, and `↩`, which websites often use to link back from a footnote.
 
-Added the arrows `← → ↑ ↓ ↩` in all four styles.
+### Umlaut
 
-Moved the hyphen, en dash and em dash up to the middle of the lowercase `x` in all four styles, the same height as the arrows.
+In letter pairs like `fä`, `fö` and `fü`, the dots no longer crowd the top of the `f`.
 
 ### Adjusted outlines
+
+The lowercase `y` was adjusted in Regular and Bold to look less like a `v` with a tail.
 
 | Weight | Glyphs |
 |---|---|
