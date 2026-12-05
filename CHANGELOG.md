@@ -6,18 +6,23 @@
 
 Reworked the lowercase `y` in Regular and Bold. The stroke no longer bends at the baseline and the arms meet lower, so the `y` looks less like a `v` with a tail.
 
+Added space between `f` and `ä ö ü` in all four styles, and moved the dots on `ä ö ü` slightly to the right, so the dots no longer crowd the top of the `f`.
+
 ### Adjusted outlines
 
 | Weight | Glyphs |
 |---|---|
-| Regular | `y` |
-| Bold | `y` |
+| Regular | `y ä ö ü` |
+| Bold | `y ä ö ü` |
+| Italic | `ä ö ü` |
+| Bold Italic | `ä ö ü` |
 
 ### Updated kerning
 
 | Weight | Retuned |
 |---|---|
 | Regular | `o→e` |
+| All four styles | `f→ä f→ö f→ü ff→ä ff→ö ff→ü` |
 
 ## v0.32
 
